@@ -32,4 +32,8 @@ Steam版 Epic Battle Fantasy 3 用の非公式日本語化パッチです。
 Steamガイド: https://steamcommunity.com/sharedfiles/filedetails/?id=3857682557
 
 Epic Battle Fantasy 3 (c) Matt Roszak / Kupo Games
-翻訳は英語版テキストからのファン翻訳です。フォントは IPAexゴシック を使用しています。
+
+翻訳は英語版テキストからのファン翻訳です。
+
+フォントは IPAexゴシック と M PLUS Rounded 1c Bold を使用しています。
+パッチを当てるときに、1か2で選べます。当て直せば後から変えることもできます。
