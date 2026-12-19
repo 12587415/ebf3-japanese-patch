@@ -19,7 +19,8 @@ Steam版 Epic Battle Fantasy 3 用の非公式日本語化パッチです。
 2. Steamで Epic Battle Fantasy 3 を右クリック → 管理 → ローカルファイルを閲覧
 3. 展開した中身をすべて、ゲームフォルダ（Epic Battle Fantasy 3.swf と同じ場所）にコピーする
 4. apply_patch.bat をダブルクリックする
-5. 「完了しました!」と出たら成功。Steamからゲームを起動する
+5. フォントの選択が出たら、1（IPAexゴシック）か2（M PLUS Rounded 1c Bold）を入力してEnterを押す
+6. 「完了しました!」と出たら成功。Steamからゲームを起動する
 
 処理には数分ほどかかります。途中で止まって見えても処理中なので、そのまま待ってください。
 
